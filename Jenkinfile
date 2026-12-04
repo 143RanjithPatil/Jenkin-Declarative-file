@@ -3,7 +3,7 @@ pipeline{
    stages{
      stage('Fetching the code from remote repo'){
          steps {
-          git branch: 'main', url: ''
+          git branch: 'master', url:'https://github.com/143RanjithPatil/Jenkin-Declarative-file.git'
            }
        }
      stage('build phase'){
