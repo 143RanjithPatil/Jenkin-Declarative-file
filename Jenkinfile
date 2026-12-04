@@ -8,7 +8,7 @@ pipeline{
        }
      stage('build phase'){
         steps{
-          build 'maven'
+          build 'Declarative'
         }
       }
      stage('testing phase'){
